@@ -21,6 +21,7 @@ function showMenu(category) {
 
 async function start() {
   // TODO 1 — put "Loading menu…" in the status element (textContent)
+  
 
   try {
     // TODO 2 — await getPageData(), then:
