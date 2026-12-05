@@ -17,7 +17,7 @@ export function escapeHtml(text) {
 export function menuCard(item) {
   // TODO Task 5
   const { id, name, price, available } = item;
-  const safeName = escaprHtml(name);
+  const safeName = escapeHtml(name);
   if(available){
     return `<li class="card" data-id="${id}"><h3>${safeName}</h3><p>${price} THB</p></li>`;
   }
